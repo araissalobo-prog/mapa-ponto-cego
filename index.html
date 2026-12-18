@@ -42,6 +42,24 @@ button:disabled{opacity:.65;cursor:wait}
 @media(max-width:420px){body{padding:10px}.cartao{padding:18px;border-radius:22px}.capa{width:72px}.topo{gap:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<!-- Meta Pixel (Pixel - Raissa Lobo, BM - Raissa Lobo) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1270854941407622');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1270854941407622&ev=PageView&noscript=1"></noscript>
+<!-- Microsoft Clarity -->
+<script>
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window,document,"clarity","script","zv02xqvvk0");
+</script>
 </head>
 <body>
 <main class="cartao">
@@ -75,11 +93,11 @@ button:disabled{opacity:.65;cursor:wait}
 <div class="check" aria-hidden="true">✓</div>
 <h2>Seu mapa está aqui</h2>
 <p>Baixa o PDF, reserva 15 minutos e responde com a verdade do seu dia a dia, tá?</p>
-<a class="botao" href="mapa-do-ponto-cego.pdf" download>Baixar o Mapa do Ponto Cego</a>
+<a class="botao" href="mapa-do-ponto-cego.pdf" download onclick="if(window.clarity)clarity('event','download_mapa');">Baixar o Mapa do Ponto Cego</a>
 <p style="margin-top:16px">Depois de fazer, posta o seu perfil dominante nos Stories e me marca em <strong>@araissalobo</strong>. Você escolhe o que mostrar.</p>
 <div class="convite">
 <p>Se o mapa mostrar que a causa continua escondida, o próximo passo é o Dossiê Ponto Cego, diagnóstico completo do seu negócio. As 10 primeiras vagas estão a R$ 1.297 com o cupom PONTOCEGO.</p>
-<a href="https://araissalobo.com.br/dossie/">Conhecer o Dossiê Ponto Cego</a>
+<a href="https://araissalobo.com.br/dossie/" onclick="if(window.fbq)fbq('trackCustom','CliqueDossie',{origem:'mapa'});if(window.clarity)clarity('event','clique_dossie');">Conhecer o Dossiê Ponto Cego</a>
 </div>
 </div>
 </main>
@@ -162,6 +180,8 @@ form.addEventListener("submit", async (event) => {
       localStorage.setItem("leads-mapa-teste", JSON.stringify(salvos));
       console.info("Modo de teste local. Lead guardado no navegador:", lead);
     }
+    if (window.fbq) fbq("track", "Lead", {content_name: "Mapa do Ponto Cego"});
+    if (window.clarity) clarity("event", "lead_mapa");
     document.querySelector("#captura").style.display = "none";
     const obrigado = document.querySelector("#obrigado");
     obrigado.classList.add("mostrar");
