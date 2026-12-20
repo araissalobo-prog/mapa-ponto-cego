@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 conteúdos gratuitos | Raíssa Lobo</title>
+<meta name="description" content="Preenche os seus dados e libera o documento com os 7 conteúdos gratuitos.">
+<meta property="og:title" content="7 conteúdos gratuitos">
+<meta property="og:description" content="Os 7 conteúdos que todo dono de negócio devia ver antes de 2027, com os links num documento só.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--grafite:#1d1a18;--creme:#efe7da;--creme2:#f7f1e6;--vinho:#4a1b26;--cobre:#b3693f;--linha:rgba(29,26,24,.16);--erro:#9b2226;--ok:#276749}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at 85% 0,rgba(179,105,63,.28),transparent 42%),var(--creme);color:var(--grafite);display:grid;place-items:center;padding:14px}
+.cartao{width:min(520px,100%);background:var(--creme2);border:1px solid var(--linha);border-radius:26px;padding:22px;box-shadow:0 18px 50px rgba(29,26,24,.14)}
+.marca{font-size:.82rem;font-weight:700;letter-spacing:.04em;margin:0 0 16px}.marca span{color:var(--cobre)}
+.topo{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.capa{width:86px;aspect-ratio:3/4;object-fit:cover;border-radius:12px;box-shadow:0 10px 24px rgba(29,26,24,.28);transform:rotate(-2deg);flex:0 0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.7rem;font-weight:700;color:var(--cobre);margin:0 0 7px}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(1.65rem,7vw,2.35rem);line-height:1.02;letter-spacing:-.025em;margin:0}
+h1 em{font-style:normal;color:var(--vinho)}
+.instrucao{font-size:1rem;margin:0 0 16px}
+label{display:block;font-weight:700;font-size:.92rem;margin:0 0 6px}
+input{width:100%;font:inherit;padding:13px 14px;border:1.5px solid #cfc3b2;border-radius:13px;background:#fff;margin-bottom:12px}
+input:focus{outline:3px solid rgba(179,105,63,.35);border-color:var(--cobre)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.84rem;line-height:1.4;margin:2px 0 14px}
+.consent input{width:19px;height:19px;flex:0 0 auto;margin:1px 0 0;accent-color:var(--vinho)}
+button,.botao{display:inline-flex;justify-content:center;align-items:center;width:100%;border:0;border-radius:999px;padding:16px 22px;background:var(--cobre);color:#fff;font:700 1.02rem Inter,sans-serif;text-decoration:none;cursor:pointer}
+button:hover,.botao:hover{background:#9d5831}
+button:disabled{opacity:.65;cursor:wait}
+.aviso{font-size:.8rem;opacity:.75;margin:11px 0 0;text-align:center}
+.erro{display:none;background:#fff1f1;color:var(--erro);border:1px solid #efb8b8;padding:11px 13px;border-radius:13px;margin-bottom:13px;font-weight:600;font-size:.92rem}
+.obrigado{display:none}.obrigado.mostrar{display:block}
+.check{width:52px;height:52px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:1.8rem;margin-bottom:14px}
+.obrigado h2{font-family:"Bricolage Grotesque",sans-serif;font-size:2rem;line-height:1.05;margin:0 0 10px}
+.obrigado p{margin:0 0 14px}
+.convite{border-top:1px solid var(--linha);margin-top:18px;padding-top:16px;font-size:.95rem}
+.convite a{font-weight:700;color:var(--vinho)}
+@media(max-width:420px){body{padding:10px}.cartao{padding:18px;border-radius:22px}.capa{width:72px}.topo{gap:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="cartao">
+<p class="marca">Raíssa Lobo <span>| Estrategista Digital</span></p>
+
+<div id="captura">
+<div class="topo">
+<img class="capa" src="assets/capa-01.png" alt="Capa do Mapa do Ponto Cego">
+<div>
+<p class="eyebrow">Você pediu, chegou</p>
+<h1>Seus 7 conteúdos estão <em>prontos para baixar</em></h1>
+</div>
+</div>
+<p class="instrucao">Para receber o documento com os links dos 7 conteúdos, preenche os dados aqui embaixo que o download é liberado na hora.</p>
+
+<form id="form-captura" novalidate>
+<div class="erro" id="erro" role="alert"></div>
+<label for="nome">Seu nome</label>
+<input id="nome" name="nome" autocomplete="name" placeholder="Como posso te chamar?" required>
+<label for="email">Seu e-mail</label>
+<input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com.br" required>
+<label for="whatsapp">Seu WhatsApp</label>
+<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 98765-4321" required>
+<label class="consent"><input id="consentimento" type="checkbox" required><span>Autorizo guardar meu nome, e-mail e WhatsApp para enviar o documento e comunicações sobre o Mapa do Ponto Cego e o Dossiê. Posso pedir a exclusão quando quiser.</span></label>
+<button id="enviar" type="submit">Liberar meu documento</button>
+<p class="aviso">Seus dados ficam comigo. Nada de vender lista.</p>
+</form>
+</div>
+
+<div class="obrigado" id="obrigado" tabindex="-1" aria-live="polite">
+<div class="check" aria-hidden="true">✓</div>
+<h2>Seu documento está aqui</h2>
+<p>Baixa o PDF e repara em qual dos 7 te incomoda mais. É bem provável que o seu resultado esteja travando exatamente ali.</p>
+<a class="botao" href="https://drive.google.com/uc?id=1-wtVTwOUh73M4A5N3LX_JEuxH2Re54Rh&export=download">Baixar o documento com os 7 links</a>
+<p style="margin-top:16px">Depois de assistir, me conta no direct qual dos 7 mais te incomodou, tá?</p>
+<div class="convite">
+<p>E se você quiser descobrir o que está por trás disso no seu negócio, baixa gratuitamente o autodiagnóstico Mapa do Ponto Cego.</p>
+<a href="https://mapa.araissalobo.com.br/?palavra=LINKS">Baixar gratuitamente o autodiagnóstico Mapa do Ponto Cego</a>
+</div>
+</div>
+</main>
+<script>
+/*
+  CONFIGURAÇÃO ÚNICA DO BACKEND
+  Cole aqui a URL do Web App do Google Apps Script depois de publicar.
+  Enquanto estiver vazio, a página roda em modo de teste local e guarda
+  o lead no navegador, sem enviar para fora.
+*/
+const CONFIG = {
+  endpoint: "https://script.google.com/macros/s/AKfycbwPF8k9X3sUjGz7Yn4Pj2Q42TnYCwFlL1Zr5JKDIz2-Op6JicuWuNAk6467gcCE1XDN/exec",
+  pdf: "mapa-do-ponto-cego.pdf"
+};
+
+const params = new URLSearchParams(location.search);
+const origem = {
+  palavra: params.get("palavra") || params.get("keyword") || "",
+  utm_source: params.get("utm_source") || "",
+  utm_medium: params.get("utm_medium") || "",
+  utm_campaign: params.get("utm_campaign") || "",
+  utm_content: params.get("utm_content") || "",
+  utm_term: params.get("utm_term") || "",
+  pagina_origem: document.referrer || location.href
+};
+
+const form = document.querySelector("#form-captura");
+const erro = document.querySelector("#erro");
+const botao = document.querySelector("#enviar");
+const whatsapp = document.querySelector("#whatsapp");
+
+whatsapp.addEventListener("input", () => {
+  let d = whatsapp.value.replace(/\D/g, "").slice(0, 11);
+  if (d.length > 6) d = `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`;
+  else if (d.length > 2) d = `(${d.slice(0,2)}) ${d.slice(2)}`;
+  else if (d.length) d = `(${d}`;
+  whatsapp.value = d;
+});
+
+function mostrarErro(texto) {
+  erro.textContent = texto;
+  erro.style.display = "block";
+}
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  erro.style.display = "none";
+  const nome = document.querySelector("#nome").value.trim();
+  const email = document.querySelector("#email").value.trim().toLowerCase();
+  const tel = whatsapp.value.replace(/\D/g, "");
+  const consentimento = document.querySelector("#consentimento").checked;
+
+  if (nome.length < 2) return mostrarErro("Me conta o seu nome para eu te entregar o mapa.");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return mostrarErro("Confere o seu e-mail, tá? Parece que faltou alguma coisa.");
+  if (!/^[1-9]{2}9\d{8}$/.test(tel)) return mostrarErro("Confere o seu WhatsApp com DDD e o 9 na frente do número.");
+  if (!consentimento) return mostrarErro("Marca a autorização para eu poder guardar os seus dados e te enviar o mapa.");
+
+  const lead = {
+    data: new Date().toISOString(),
+    nome, email, whatsapp: "+55" + tel,
+    ...origem,
+    consentimento: "sim",
+    consentimento_texto: "Autorizo guardar nome, e-mail e WhatsApp para enviar o Mapa do Ponto Cego e comunicações relacionadas ao resultado e ao Dossiê."
+  };
+
+  botao.disabled = true;
+  botao.textContent = "Liberando o seu mapa...";
+
+  try {
+    if (CONFIG.endpoint) {
+      await fetch(CONFIG.endpoint, {
+        method: "POST",
+        mode: "no-cors",
+        headers: {"Content-Type": "text/plain;charset=utf-8"},
+        body: JSON.stringify(lead)
+      });
+    } else {
+      const salvos = JSON.parse(localStorage.getItem("leads-mapa-teste") || "[]");
+      salvos.push(lead);
+      localStorage.setItem("leads-mapa-teste", JSON.stringify(salvos));
+      console.info("Modo de teste local. Lead guardado no navegador:", lead);
+    }
+    document.querySelector("#captura").style.display = "none";
+    const obrigado = document.querySelector("#obrigado");
+    obrigado.classList.add("mostrar");
+    obrigado.focus();
+  } catch (e) {
+    mostrarErro("Deu um erro ao guardar o seu cadastro. Tenta de novo em alguns segundos, tá?");
+    botao.disabled = false;
+    botao.textContent = "Liberar meu mapa";
+  }
+});
+</script>
+</body>
+</html>
